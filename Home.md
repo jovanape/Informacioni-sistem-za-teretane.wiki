@@ -17,6 +17,7 @@ Planirano za naredni zadatak:
 
 #### Tamara Ivanović 1108/2020
 Urađeno za ovaj zadatak: 
+* Uvodni tekst vezan za analizu sistema
 * Opis sledećih slučajeva upotrebe:
    * Uzivo registracija
    * Plaćanje uživo
@@ -30,6 +31,7 @@ Planirano za naredni zadatak:
 
 #### Jana Jovičić 1097/2019
 Urađeno za ovaj zadatak: 
+* Proširenje uvodnog teksta vezanog za analizu sistema
 * Dijagram slučajeva upotrebe koji se odnose na personalne treninge
 * Opis sledećih slučajeva upotrebe koji se odnose na personalne tereninge:
    * Dodavanje slobodnog termina u raspored (od strane personalnog trenera)

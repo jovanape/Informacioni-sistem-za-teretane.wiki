@@ -28,7 +28,8 @@ Urađeno za ovaj zadatak:
 
 Planirano za naredni zadatak: 
 * Kreirati dijagram sekvenci za plaćanje uživo
-* Dodati opis slučajeva upotrebe za grupne treninge i prateće dijagrame
+* Dodati neke opise slučajeva upotrebe za grupne treninge i prateće dijagrame
+* Dodati neke prateće dijagrame uz slučajeve upotrebe za personalne treninge
 ------------------------------------
 
 #### Jana Jovičić 1097/2019
@@ -46,6 +47,7 @@ Urađeno za ovaj zadatak:
 Planirano za naredni zadatak: 
 * Dodati opis slučaja/slučajeva upotrebe koji su vezani za praćenje napretka (testiranje, pravljenje novog plana vežbanja/ishrane i slično) klijenta koji ide na personalne treninge
 * Dodati neke prateće dijagrame uz slučajeve upotrebe za personalne treninge
+* Dodati neke opise slučajeva upotrebe za grupne treninge i prateće dijagrame
 * ...
 ------------------------------------
 

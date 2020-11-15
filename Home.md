@@ -8,7 +8,6 @@ Urađeno za ovaj zadatak:
    * Registracija neregistrovanog korisnika 
    * Ograničen pristup informacijama za neregistrovanog korisnika 
    * Online plaćanje za registrovanog korisnika 
-* ...
 
 Planirano za naredni zadatak: 
 * ...
@@ -48,7 +47,7 @@ Planirano za naredni zadatak:
 * Dodati opis slučaja/slučajeva upotrebe koji su vezani za praćenje napretka (testiranje, pravljenje novog plana vežbanja/ishrane i slično) klijenta koji ide na personalne treninge
 * Dodati neke prateće dijagrame uz slučajeve upotrebe za personalne treninge
 * Dodati neke opise slučajeva upotrebe za grupne treninge i prateće dijagrame
-* ...
+
 ------------------------------------
 
 #### Selena Vukadinović 1070/2020

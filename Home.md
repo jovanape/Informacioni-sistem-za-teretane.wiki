@@ -22,11 +22,13 @@ Urađeno za ovaj zadatak:
    * Uzivo registracija
    * Plaćanje uživo
    * Evidencija prisustva 
-* ...
+* Kreirani dijagrami:
+   * Dijagram aktivnosti evidencije prisustva
+   * Dijagram aktivnosti registracije uživo
 
 Planirano za naredni zadatak: 
-* ...
-
+* Kreirati dijagram sekvenci za plaćanje uživo
+*...
 ------------------------------------
 
 #### Jana Jovičić 1097/2019

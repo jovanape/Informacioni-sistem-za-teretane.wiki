@@ -10,7 +10,11 @@ Urađeno za ovaj zadatak:
    * Online plaćanje za registrovanog korisnika 
 
 Planirano za naredni zadatak: 
-* ...
+* Opis sledećih slučajeva upotrebe:
+   * Online prijava registrovanog korisnika 
+   * Izbor vrste članarine registrovanog korisnika 
+   * Odabir načina treniranja za registrovanog korisnika
+
 
 ------------------------------------
 

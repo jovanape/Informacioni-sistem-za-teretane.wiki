@@ -1,11 +1,54 @@
 ## Zadatak - rok do 15.11.2020.
-* Napisana je prva verzija analize sistema sa pratećim dijagramima.
-* Napisani su slučajevi upotrebe:
-   * Dijagram svih slučajeva upotreba korisnika (Jovana Pejkić)
-   * Registracija neregistrovanog korisnika (Jovana Pejkić)
+------------------------------------
+
+#### Jovana Pejkić 1089/2020
+Urađeno za ovaj zadatak: 
+* Dijagram svih slučajeva upotreba korisnika
+* Opis sledećih slučajeva upotrebe:
+   * Registracija neregistrovanog korisnika 
+   * Ograničen pristup informacijama za neregistrovanog korisnika 
+   * Online plaćanje za registrovanog korisnika 
+* ...
+
+Planirano za naredni zadatak: 
+* ...
+
+------------------------------------
+
+#### Tamara Ivanović 1108/2020
+Urađeno za ovaj zadatak: 
+* Opis sledećih slučajeva upotrebe:
    * Uzivo registracija
-   * Ograničen pristup informacijama za neregistrovanog korisnika (Jovana Pejkić)
-   * Online plaćanje za registrovanog korisnika (Jovana Pejkić)
    * Plaćanje uživo
-   * Evidencija prisustva
-   * Personalni treninzi
+   * Evidencija prisustva 
+* ...
+
+Planirano za naredni zadatak: 
+* ...
+
+------------------------------------
+
+#### Jana Jovičić 1097/2019
+Urađeno za ovaj zadatak: 
+* Dijagram slučajeva upotrebe koji se odnose na personalne treninge
+* Opis sledećih slučajeva upotrebe koji se odnose na personalne tereninge:
+   * Dodavanje slobodnog termina u raspored (od strane personalnog trenera)
+   * Brisanje slobodnog termina u raspored (od strane personalnog trenera)
+   * Online zakazivanje prisustva personalnom treningu (od strane klijenta)
+   * Online otkazivanje prisustva personalnom treningu (od strane klijenta)
+   * Uživo zakazivanje prisustva personalnom treningu (od strane klijenta)
+   * Uživo otkazivanje prisustva personalnom treningu (od strane klijenta)
+
+Planirano za naredni zadatak: 
+* Dodati opis slučaja/slučajeva upotrebe koji su vezani za praćenje napretka (testiranje, pravljenje novog plana vežbanja/ishrane i slično) klijenta koji ide na personalne treninge
+* Dodati neke prateće dijagrame uz slučajeve upotrebe za personalne treninge
+* ...
+------------------------------------
+
+#### Selena Vukadinović 1070/2020
+Urađeno za ovaj zadatak: 
+* ...
+
+Planirano za naredni zadatak: 
+* ...
+------------------------------------

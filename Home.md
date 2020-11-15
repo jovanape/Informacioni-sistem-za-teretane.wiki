@@ -14,7 +14,7 @@ Planirano za naredni zadatak:
    * Online prijava registrovanog korisnika 
    * Izbor vrste članarine registrovanog korisnika 
    * Odabir načina treniranja za registrovanog korisnika
-
+* Ubaciti sve potrebne prateće dijagrame (UML, DTP, BPMN) koji se tiču korisnika
 
 ------------------------------------
 

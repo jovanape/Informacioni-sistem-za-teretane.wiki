@@ -10,6 +10,7 @@ Planirano za naredni zadatak:
 #### Tamara Ivanović 1108/2020
 Urađeno za ovaj zadatak: 
 * Izmena grešaka u slučajevima: Registracija uživo, plaćanje uživo i evidencija dolazaka
+* Kreirani slučajevi upotrebe: kreiranje takmičenja, prijava za sudiju, prijava za takmičenje uživo, izmena podataka o takmičenju, otkazivanje takmičenja
 * ...
 
 Planirano za naredni zadatak: 

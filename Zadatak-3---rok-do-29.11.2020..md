@@ -21,7 +21,8 @@ Planirano za naredni zadatak:
 Urađeno za ovaj zadatak: 
 * Dijagram aktivnosti za online zakazivanje prisustva personalnom treningu 
 * Slučaj upotrebe testiranja napretka klijenta u okviru personalnih treninga
-* Slucaj upotrebe za kreiranje programa obuke za licencu za trenera
+* Slučaj upotrebe za kreiranje programa obuke za licencu za trenera
+* Slučajevi upotrebe za prijavu na program obuke za licencu (online i uživo)
 * ...
 
 Planirano za naredni zadatak: 

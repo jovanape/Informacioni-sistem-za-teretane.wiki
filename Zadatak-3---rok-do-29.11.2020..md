@@ -19,7 +19,9 @@ Planirano za naredni zadatak:
 
 #### Jana Jovičić 1097/2019
 Urađeno za ovaj zadatak: 
+* Dijagram aktivnosti za online zakazivanje prisustva personalnom treningu 
 * ...
+
 Planirano za naredni zadatak: 
 * ...
 

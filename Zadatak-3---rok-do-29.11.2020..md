@@ -20,6 +20,7 @@ Planirano za naredni zadatak:
 #### Jana Jovičić 1097/2019
 Urađeno za ovaj zadatak: 
 * Dijagram aktivnosti za online zakazivanje prisustva personalnom treningu 
+* Slučaj upotrebe testiranja napretka klijenta u okviru personalnih treninga
 * ...
 
 Planirano za naredni zadatak: 

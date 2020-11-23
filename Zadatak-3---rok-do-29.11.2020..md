@@ -23,6 +23,7 @@ Urađeno za ovaj zadatak:
 * Slučaj upotrebe testiranja napretka klijenta u okviru personalnih treninga
 * Slučaj upotrebe za kreiranje programa obuke za licencu za trenera
 * Slučajevi upotrebe za prijavu na program obuke za licencu (online i uživo)
+* Slučaj upotrebe vezan za rezultate programa obuke i izdavanje licenci 
 * ...
 
 Planirano za naredni zadatak: 

@@ -1,6 +1,15 @@
 #### Jovana Pejkić 1089/2020
-Urađeno za ovaj zadatak: 
-* ...
+Urađeno za ovaj zadatak:
+* dodati novi slučajevi upotrebe za dečju igraonicu:
+  * Usluge igraonice online
+  * Usluge igraonice uživo
+* sređena ošišana latinica u slučajevima upotrebe:
+  * Registracija neregistrovanog korisnika
+  * Online plaćanje za registrovanog korisnika
+* obrisan slučaj upotrebe:
+  * Ograničen pristup informacijama za neregistrovanog korisnika
+* obrisani suvišni delovi teksta u zagradama
+* dodat novi autor
 
 Planirano za naredni zadatak: 
 * ...

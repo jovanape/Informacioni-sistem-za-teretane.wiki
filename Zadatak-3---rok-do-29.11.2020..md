@@ -36,6 +36,7 @@ Urađeno za ovaj zadatak:
 * Slučaj upotrebe za kreiranje programa obuke za licencu za trenera
 * Slučajevi upotrebe za prijavu na program obuke za licencu (online i uživo)
 * Slučaj upotrebe vezan za rezultate programa obuke i izdavanje licenci 
+* Dijagram slučajeva upotrebe vezanih za program obuke za licencu
 * ...
 
 Planirano za naredni zadatak: 

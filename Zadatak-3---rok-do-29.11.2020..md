@@ -10,6 +10,12 @@ Urađeno za ovaj zadatak:
   * Ograničen pristup informacijama za neregistrovanog korisnika
 * obrisani suvišni delovi teksta u zagradama
 * dodat novi autor
+* dodat nov slučaj upotrebe Online prijava registrovanog korisnika
+* dodat nov slučaj upotrebe Izbor vrste članarine registrovanog
+  korisnika koji obuhvata i prethodno planirani (videti prethodni wiki)
+  slučaj upotrebe Odabir načina treniranja za registrovanog korisnika
+* dodat dijagram aktivnosti za online plaćanje klijenta
+* dodat dijagram aktivnosti za online registraciju neregistrovanog korisnika
 
 Planirano za naredni zadatak: 
 * ...

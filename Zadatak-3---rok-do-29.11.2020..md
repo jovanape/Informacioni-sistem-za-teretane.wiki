@@ -47,6 +47,7 @@ Urađeno za ovaj zadatak:
 * Slučaj upotrebe vezan za rezultate programa obuke i izdavanje licenci 
 * Dijagram slučajeva upotrebe vezanih za program obuke za licencu
 * BPMN dijagrami procesa i saradnje za prijavu za licencu za trenera 
+* Dijagram sekvenci za uživo zakazivanje prisustva personalnom treningu 
 
 Planirano za naredni zadatak: 
 * ...

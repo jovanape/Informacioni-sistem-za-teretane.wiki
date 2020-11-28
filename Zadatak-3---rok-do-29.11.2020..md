@@ -16,6 +16,8 @@ Urađeno za ovaj zadatak:
   slučaj upotrebe Odabir načina treniranja za registrovanog korisnika
 * dodat dijagram aktivnosti za online plaćanje klijenta
 * dodat dijagram aktivnosti za online registraciju neregistrovanog korisnika
+* izmenjen slučaj upotrebe za online plaćanje klijenta (kako bi bio u skladu
+  sa novododatim slučajem upotrebe Izbor vrste članarine registrovanog korisnika)
 
 Planirano za naredni zadatak: 
 * ...

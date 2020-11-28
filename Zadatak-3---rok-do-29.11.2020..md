@@ -1,8 +1,7 @@
 #### Jovana Pejkić 1089/2020
 Urađeno za ovaj zadatak:
-* dodati novi slučajevi upotrebe za dečju igraonicu:
-  * Usluge igraonice online
-  * Usluge igraonice uživo
+* dodati novi slučajevi upotrebe za dečju igraonicu: Usluge igraonice online
+* dodat nov slučaj upotrebe za dečju igraonicu: Usluge igraonice uživo 
 * sređena ošišana latinica u slučajevima upotrebe:
   * Registracija neregistrovanog korisnika
   * Online plaćanje za registrovanog korisnika
@@ -10,14 +9,16 @@ Urađeno za ovaj zadatak:
   * Ograničen pristup informacijama za neregistrovanog korisnika
 * obrisani suvišni delovi teksta u zagradama
 * dodat novi autor
-* dodat nov slučaj upotrebe Online prijava registrovanog korisnika
-* dodat nov slučaj upotrebe Izbor vrste članarine registrovanog
+* dodat nov slučaj upotrebe za korisnika: Online prijava registrovanog korisnika
+* dodat nov slučaj upotrebe za korisnika: Izbor vrste članarine registrovanog
   korisnika koji obuhvata i prethodno planirani (videti prethodni wiki)
   slučaj upotrebe Odabir načina treniranja za registrovanog korisnika
 * dodat dijagram aktivnosti za online plaćanje klijenta
 * dodat dijagram aktivnosti za online registraciju neregistrovanog korisnika
 * izmenjen slučaj upotrebe za online plaćanje klijenta (kako bi bio u skladu
   sa novododatim slučajem upotrebe Izbor vrste članarine registrovanog korisnika)
+* dodat nov slučaj upotrebe za dečju igraonicu: Dodavanje nove igraonice
+* dodat nov slučaj upotrebe za dečju igraonicu: Uklanjanje postojeće igraonice
 
 Planirano za naredni zadatak: 
 * ...

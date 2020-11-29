@@ -55,6 +55,9 @@ Urađeno za ovaj zadatak:
 * Dijagram slučajeva upotrebe vezanih za program obuke za licencu
 * BPMN dijagrami procesa i saradnje za prijavu za licencu za trenera 
 * Dijagram sekvenci za uživo zakazivanje prisustva personalnom treningu 
+* Dijagram aktivnosti za uživo otkazivanje prisustva personalnom treningu
+* Dijagram konteksta
+* Dijagram toka podataka nivoa 1
 
 Planirano za naredni zadatak: 
 * ...

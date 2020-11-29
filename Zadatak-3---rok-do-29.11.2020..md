@@ -19,6 +19,13 @@ Urađeno za ovaj zadatak:
   sa novododatim slučajem upotrebe Izbor vrste članarine registrovanog korisnika)
 * dodat nov slučaj upotrebe za dečju igraonicu: Dodavanje nove igraonice
 * dodat nov slučaj upotrebe za dečju igraonicu: Uklanjanje postojeće igraonice
+* dodati dijagrami aktivnosti:
+  * Dijagram aktivnosti za dodavanje nove igraonice
+  * Dijagram aktivnosti za korišćenje usluga igraonice online
+  * Dijagram aktivnosti za uklanjanje postojeće igraonice
+* dodati dijagrami sekvenci:
+  * Dijagram sekvenci za korišćenje usluga igraonice uživo
+
 
 Planirano za naredni zadatak: 
 * ...

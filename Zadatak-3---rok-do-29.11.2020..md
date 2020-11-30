@@ -25,7 +25,9 @@ Urađeno za ovaj zadatak:
   * Dijagram aktivnosti za uklanjanje postojeće igraonice
 * dodati dijagrami sekvenci:
   * Dijagram sekvenci za korišćenje usluga igraonice uživo
-
+* dodat BPMN dijagram saradnje za izbor vrste članarine uživo
+* slučajevi upotrebe koji se tiču korisnika prebačeni su u sekciju
+  "Aktivnosti neregistrovanog korisnika" i "Aktivnosti klijenta"
 
 Planirano za naredni zadatak: 
 * ...

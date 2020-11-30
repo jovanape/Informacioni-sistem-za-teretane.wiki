@@ -30,7 +30,7 @@ Urađeno za ovaj zadatak:
   "Aktivnosti neregistrovanog korisnika" i "Aktivnosti klijenta"
 
 Planirano za naredni zadatak: 
-* ...
+* Pripremljen je model baze podataka
 
 ------------------------------------
 

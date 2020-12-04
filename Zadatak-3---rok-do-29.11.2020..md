@@ -28,6 +28,12 @@ Urađeno za ovaj zadatak:
 * dodat BPMN dijagram saradnje za izbor vrste članarine uživo
 * slučajevi upotrebe koji se tiču korisnika prebačeni su u sekciju
   "Aktivnosti neregistrovanog korisnika" i "Aktivnosti klijenta"
+* dodat BPMN dijagram procesa online prijave klijenta
+* dodat BPMN dijagram procesa odabira paketa i programa online
+* ispravljeni dijagrami slučajeva upotrebe za registrovanog i neregistrovanog
+  korisnika
+* dijagrami slučajeva upotrebe za registrovanog i neregistrovanog korisnika
+  dodati u main.tex
 
 Planirano za naredni zadatak: 
 * Pripremljen je model baze podataka

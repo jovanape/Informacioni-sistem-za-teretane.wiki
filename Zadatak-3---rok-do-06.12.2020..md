@@ -47,7 +47,7 @@ Urađeno za ovaj zadatak:
 * Kreirani dijagrami:
   1. Dijagram slučajeva upotrebe: za takmičenje
   2. Dijagrami aktivnosti: za kreiranje takmičenja, prijavu na takmičenje uživo, izmena podataka o takmičenju, otkazivanje takmičenja
-  3. Dijagrami sekvenci:
+  3. Dijagrami sekvenci: za prijavu na takmičenje uživo
 
 Planirano za naredni zadatak: 
 * ...

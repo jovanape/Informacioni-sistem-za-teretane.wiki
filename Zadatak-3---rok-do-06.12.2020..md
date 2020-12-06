@@ -102,6 +102,7 @@ Urađeno za ovaj zadatak:
   - Dijagram aktivnosti: Online prijavljivanje treninga
   - Dijagram sekvenci: Zakazivanje grupnih treninga uživo
   - BPMN diagram: Prijavljivanj za probni trening (Rađeno u Visual Paradigm Modelar, nemam licencu za Enterprise verziju)
+
 Planirano za naredni zadatak:
 * Pripremljen je model baze podataka
 ------------------------------------

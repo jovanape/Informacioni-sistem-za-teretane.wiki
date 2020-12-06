@@ -79,3 +79,29 @@ Urađeno za ovaj zadatak:
 Planirano za naredni zadatak: 
 * ...
 ------------------------------------
+
+
+------------------------------------
+
+#### Katarina Djuric 1069/2020
+Urađeno za ovaj zadatak: 
+* Napisani slučajevi upotrebe za aktivnosti vezane za grupne treninge:
+  - Zakazivanje sale i termina grupnog treninga
+  - Otkazivanje grupnog treninga
+  - Ažuriranje termina
+  - Ažuriranje sale
+  - Ažuriranje dozvoljenog broja korisnika
+  - Online prijavljivanje za grupni trening
+  - Online otkazivanje prijave za grupni trening
+  - Uživo prijavljivanje za grupni trening
+  - Uživo otkazivanje prijave za grupni trening
+  - Evaluacija grupnih treninga
+  - Prijavljivanje za probni grupni trening
+*Nactani dijagrami:
+  - Dijagram slučajeva upotrebe grupnih treninga
+  - Dijagram aktivnosti: Online prijavljivanje treninga
+  - Dijagram sekvenci: Zakazivanje grupnih treninga uživo
+  - BPMN diagram: Prijavljivanj za probni trening (Rađeno u Visual Paradigm Modelar, nemam licencu za Enterprise verziju)
+Planirano za naredni zadatak:
+* Pripremljen je model baze podataka
+------------------------------------

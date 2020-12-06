@@ -74,13 +74,21 @@ Planirano za naredni zadatak:
 
 #### Selena Vukadinović 1070/2020
 Urađeno za ovaj zadatak: 
-* ...
+* Opisani slučajevi upotrebe ažuriranja i brisanja naloga zaposlenog
+* Opisani slučajevi upotrebe ažuriranja i brisanja vrste treninga
+* Opisani slučajevi upotrebe ažuriranja i brisanja lokacije teretane
+* Opisan slučaj upotrebe evidencije dolaska u igraonicu
+* Dodati dijagrami aktivnosti za opisane slučajeve upotrebe:
+  * evidencije dolaska u igraonicu
+  * registracije novog zaposlenog u sistemu
+  * dodavanja nove lokacije
+  * ažuriranja naloga zaposlenog
+  * ažuriranja vrste treninga
+  * brisanja lokacije teretane
+* Dopunjeni opisi slučajeva upotrebe tako da se poklapaju sa isplaniranim modelom baze podataka
 
 Planirano za naredni zadatak: 
-* ...
-------------------------------------
-
-
+* Završetak rada na modelu baze podataka
 ------------------------------------
 
 #### Katarina Djuric 1069/2020

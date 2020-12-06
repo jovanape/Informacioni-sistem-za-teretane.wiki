@@ -19,6 +19,13 @@ Planirano za naredni zadatak:
 **Selena Vukadinović 1070/2020**
 
 Urađeno za ovaj zadatak:
+* Dodati entiteti:
+  * Zaposleni
+  * Administrator
+  * Lokacija
+  * Vrsta treninga
+  * Cena treninga
+
 Planirano za naredni zadatak:
 
 

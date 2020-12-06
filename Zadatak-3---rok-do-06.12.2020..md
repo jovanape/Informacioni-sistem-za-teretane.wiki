@@ -68,7 +68,7 @@ Urađeno za ovaj zadatak:
 * Dijagram toka podataka nivoa 1
 
 Planirano za naredni zadatak: 
-* ...
+* Pripremljen je model baze podataka
 
 ------------------------------------
 

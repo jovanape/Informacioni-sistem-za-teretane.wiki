@@ -56,9 +56,13 @@ Planirano za naredni zadatak:
 
 #### Selena Vukadinović 1070/2020
 Urađeno za ovaj zadatak: 
-* ...
+* Dijagram i opis slučajeva upotrebe dodavanje naloga zaposlenog
+* Dijagram i opis slučajeva upotrebe dodavanje lokacije teretane
+* Dijagram i opis slučajeva upotrebe dodavanje vrste treninga
 
 Planirano za naredni zadatak: 
-* ...
+* Dodati još dijagrama i opisa slučajeva uoptrebe za naloge zaposlenog
+* Dodati još dijagrama i opisa slučajeva uoptrebe za lokacije teretane
+* Dodati još dijagrama i opisa slučajeva uoptrebe za vrste treninga
 ------------------------------------
 Propratni dijagrami i eventualni slućajevi upotrebe za koje se pokaže potreba će biti ravnomerno raspoređeni među autorima.

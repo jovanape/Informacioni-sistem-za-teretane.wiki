@@ -50,7 +50,7 @@ Urađeno za ovaj zadatak:
   3. Dijagrami sekvenci: za prijavu na takmičenje uživo
 
 Planirano za naredni zadatak: 
-* ...
+* pripremljen je model baze podataka
 ------------------------------------
 
 #### Jana Jovičić 1097/2019

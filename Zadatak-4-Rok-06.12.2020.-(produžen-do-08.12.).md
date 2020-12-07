@@ -13,6 +13,8 @@ Planirano za naredni zadatak:
 **Jana Jovičić 1097/2019**
 
 Urađeno za ovaj zadatak:
+* Dodati entiteti: Trener, Trening, Personalni trening, Raspored klijenta, Raspored personalnog trenera
+
 Planirano za naredni zadatak:
 
 

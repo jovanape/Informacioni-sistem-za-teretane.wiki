@@ -7,6 +7,7 @@ Planirano za naredni zadatak:
 **Tamara Ivanović 1108/2020**
 
 Urađeno za ovaj zadatak:
+* Dodati i povezani entiteti: takmicenje, discipline,sudije, takmicar, dolaske i participaciju
 Planirano za naredni zadatak:
 
 

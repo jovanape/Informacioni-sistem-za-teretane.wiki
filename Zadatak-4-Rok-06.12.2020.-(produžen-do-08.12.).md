@@ -13,7 +13,7 @@ Planirano za naredni zadatak:
 **Jana Jovičić 1097/2019**
 
 Urađeno za ovaj zadatak:
-* Dodati i povezani entiteti: Trener, Trening, Personalni trening, Raspored klijenta, Raspored personalnog trenera, Program obuke za licencu, Prijava za program obuke, Ispit, Komisija 
+* Dodati i povezani entiteti: Trener, Trening, Personalni trening, Raspored klijenta, Raspored personalnog trenera, Program obuke za licencu, Prijava za program obuke, Ispit, Komisija, Čas programa obuke 
 
 Planirano za naredni zadatak:
 

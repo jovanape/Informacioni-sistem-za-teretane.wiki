@@ -7,9 +7,11 @@ Planirano za naredni zadatak:
 **Tamara Ivanović 1108/2020**
 
 Urađeno za ovaj zadatak:
-* Dodati i povezani entiteti: takmicenje, discipline,sudije, takmicar, dolaske i participaciju
-Planirano za naredni zadatak:
+* Dodati i povezani entiteti: takmicenje, discipline,sudije, takmicar, dolaske i participaciju. 
+* Napisana početna verzija pratećeg teksta za opis baze podataka, najviše za deo koji obuhvata prethodno navedene entitete.
 
+Planirano za naredni zadatak:
+* Opisati jedan od slojeva arhitekture po dogovoru.
 
 **Jana Jovičić 1097/2019**
 

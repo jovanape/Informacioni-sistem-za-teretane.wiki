@@ -34,7 +34,7 @@ Urađeno za ovaj zadatak:
 Planirano za naredni zadatak:
 
 
-**Katarina Đurić**
+**Katarina Đurić 1069/2020**
 
 Urađeno za ovaj zadatak:
 * U ER modelu koji opisuje bazu podataka dodala sam entite: Grupni trening, Zakazani grupni, Sala, Probni grupni, Prijavljeni na grupni kao i relacije nad prethodno pomenutim entitetim.

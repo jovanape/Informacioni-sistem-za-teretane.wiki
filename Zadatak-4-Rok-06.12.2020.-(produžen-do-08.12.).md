@@ -37,4 +37,8 @@ Planirano za naredni zadatak:
 **Katarina Đurić**
 
 Urađeno za ovaj zadatak:
+* U ER modelu koji opisuje bazu podataka dodala sam entite: Grupni trening, Zakazani trening, Sala, Probni trening, Prijavljeni na grupni kao i relacije između njih.
+* U tekstu za opis baze podataka dodala detaljniji opis prethodnih navedenih entiteta.
+
 Planirano za naredni zadatak:
+* Detaljno razraditi višesloju arhikteturu sistema i opisivanje slojeva.

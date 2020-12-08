@@ -24,14 +24,16 @@ Planirano za naredni zadatak:
 **Selena Vukadinović 1070/2020**
 
 Urađeno za ovaj zadatak:
-* Dodati entiteti:
+* Dodati entiteti i povezani entiteti:
   * Zaposleni
   * Administrator
   * Lokacija
   * Vrsta treninga
   * Cena treninga
+  * Evidencija dolaska u igraonicu
 
 Planirano za naredni zadatak:
+* Izabrati i opisati neku od arhitektura sistema.
 
 
 **Katarina Đurić 1069/2020**

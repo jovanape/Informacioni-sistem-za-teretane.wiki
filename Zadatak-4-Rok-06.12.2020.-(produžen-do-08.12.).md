@@ -17,8 +17,10 @@ Planirano za naredni zadatak:
 
 Urađeno za ovaj zadatak:
 * Dodati i povezani entiteti: Trener, Trening, Personalni trening, Raspored klijenta, Raspored personalnog trenera, Program obuke za licencu, Prijava za program obuke, Ispit, Komisija, Čas programa obuke 
+* Dodat opis prethodnih navedenih entiteta u tekst za opis baze podataka
 
 Planirano za naredni zadatak:
+* Opisati jedan od slojeva arhitekture po dogovoru.
 
 
 **Selena Vukadinović 1070/2020**

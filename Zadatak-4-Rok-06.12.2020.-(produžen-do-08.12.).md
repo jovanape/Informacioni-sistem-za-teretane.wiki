@@ -4,9 +4,11 @@ Urađeno za ovaj zadatak:
 * Dodati entiteti koji se tiču korisnika u EER model baze
 * Dodati entiteti koji se tiču igranice u EER model baze
 * Dodate odgovarajuće veze između entiteta u EER modelu baze
-*
+* Započet opis baze podataka
+
 Planirano za naredni zadatak:
 * Opisati jedan od slojeva arhitekture po dogovoru.
+
 
 **Tamara Ivanović 1108/2020**
 
@@ -16,6 +18,7 @@ Urađeno za ovaj zadatak:
 
 Planirano za naredni zadatak:
 * Opisati jedan od slojeva arhitekture po dogovoru.
+
 
 **Jana Jovičić 1097/2019**
 

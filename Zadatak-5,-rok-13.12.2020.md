@@ -7,7 +7,9 @@ Planirano za naredni zadatak:
 **Tamara Ivanović 1108/2020**
 
 Urađeno za ovaj zadatak:
+* Učestvovala u detaljnom planiranju i razradi arhitekture sisteme.
 Planirano za naredni zadatak:
+* Kreiranje Angular komponenti za potrebne strane GUI-a.
 **Jana Jovičić 1097/2019**
 
 Urađeno za ovaj zadatak:

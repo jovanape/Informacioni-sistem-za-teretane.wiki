@@ -1,8 +1,10 @@
 **Jovana Pejkić 1089/2020**
 
 Urađeno za ovaj zadatak:
-Planirano za naredni zadatak:
+* Učestvovala u detaljnom planiranju i razradi arhitekture sisteme.
 
+Planirano za naredni zadatak:
+* Kreiranje Angular komponenti za potrebne strane GUI-a.
 
 **Tamara Ivanović 1108/2020**
 

@@ -10,7 +10,11 @@ Planirano za naredni zadatak:
 
 **Tamara Ivanović 1108/2020**
 
-Urađeno za ovaj zadatak:Planirano za naredni zadatak:
+Urađeno za ovaj zadatak:
+* Kreirane komponente u Angularu: 
+- Vezano za takmicenje: takmicenja, izmena-takmicenja, kreiranje-takmicenja, obavestenje-takmicenje, otkazivanje-takmicenja, participacija-takmicenje, prijavi takmicara. 
+- Vezano za recepcionara: evidencija-dolazaka i placanje-clanarine
+Planirano za naredni zadatak:
 
 
 **Jana Jovičić 1097/2019**

@@ -2,10 +2,16 @@
 
 Urađeno za ovaj zadatak:
 * Opisani entiteti Klijent, Uplate, Paketi, Ponude_igraonice, Igraonica.
-* Dodate komponente za sve pakete koji treba da se nalaze na sajtu.
+* Kreirana sekcija za pakete.
+* Kreirane komponente za sve pakete koji treba da se nalaze na sajtu.
   Ove komponente sadrže opis paketa, cenu i dugme za plaćanje.
+* Kreirana sekcija za igraonice.
+* Dodati screenshot-ovi (celog web sajta i svih stranica sa paketima) u fajl screenshot-ovi web aplikacije.
 
 Planirano za naredni zadatak:
+* Napraviti stranice koje ce da sadrze opise paketa i cenu za igraonicu.
+* Napraviti formular za placanje.
+* Učestvovati u pravljenju demo-a za bar jedan slučaj upotrebe.
 
 
 **Tamara Ivanović 1108/2020**

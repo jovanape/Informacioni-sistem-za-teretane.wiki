@@ -9,7 +9,7 @@ Urađeno za ovaj zadatak:
 * Dodati screenshot-ovi (celog web sajta i svih stranica sa paketima) u fajl screenshot-ovi web aplikacije.
 
 Planirano za naredni zadatak:
-* Napraviti stranice koje ce da sadrze opise paketa i cenu za igraonicu.
+* Napraviti stranice koje ce da sadrze opise paketa i cene za igraonice.
 * Napraviti formular za placanje.
 * Učestvovati u pravljenju demo-a za bar jedan slučaj upotrebe.
 

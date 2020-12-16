@@ -25,7 +25,11 @@ Planirano za naredni zadatak:
 
 **Jana Jovičić 1097/2019**
 
-Urađeno za ovaj zadatak:Planirano za naredni zadatak:
+Urađeno za ovaj zadatak:
+* Kreirane komponente vezane za programe obuke za licence (licence i rezultati ispita) koje sadrže različite opcije u zavisnosti od toga ko je ulogovan na sistem - Administrator može da dodaje nove programe i da unosi rezultate ispita za klijente koji su prijavljeni na dati program, Klijent može da se prijavi na neki program i da vidi rezultate ispita za dati program, Recepcioner može da prijavi klijenta na neki program.
+
+Planirano za naredni zadatak:
+* Učestvovati u pravljenju demo-a za bar jedan slučaj upotrebe.
 
 
 **Selena Vukadinović 1070/2020**

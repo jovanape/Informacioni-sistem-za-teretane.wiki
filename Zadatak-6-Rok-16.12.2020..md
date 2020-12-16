@@ -20,8 +20,9 @@ Urađeno za ovaj zadatak:
 * Kreirane komponente u Angularu: 
 - Vezano za takmicenje: takmicenja, izmena-takmicenja, kreiranje-takmicenja, obavestenje-takmicenje, otkazivanje-takmicenja, participacija-takmicenje, prijavi takmicara. 
 - Vezano za recepcionara: evidencija-dolazaka i placanje-clanarine
+* Slike prethodno navedenih komponenti eksportovane i ubačene u pdf fajl zajedno sa slikama za početnu stranu.
 Planirano za naredni zadatak:
-
+* Učestvovati u pravljenju demo-a za bar jedan slučaj upotrebe.
 
 **Jana Jovičić 1097/2019**
 

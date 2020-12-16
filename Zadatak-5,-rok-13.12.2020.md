@@ -26,7 +26,11 @@ Planirano za naredni zadatak:
 **Selena Vukadinović 1070/2020**
 
 Urađeno za ovaj zadatak:
+* Učestvovala u detaljnom planiranju i razradi arhitekture sisteme.
+
 Planirano za naredni zadatak:
+* Kreiranje Angular komponenti za potrebne strane GUI-a.
+
 
 **Katarina Đurić 1069/2020**
 

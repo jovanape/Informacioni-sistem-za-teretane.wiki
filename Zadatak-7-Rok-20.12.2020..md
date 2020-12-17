@@ -1,9 +1,24 @@
 **Jovana Pejkić 1089/2020**
 
 Urađeno za ovaj zadatak:
-*
+* Napravljene stranice koje sadrže opise i cene paketa usluga igraonica.
+* Napravljena forma koja se popunjava pri kupovini nekog paketa (za teretanu).
+* Napisani .tex fajlovi (sekcije) o korisničkom interfejsu, i to o stranicama sa:
+    * paketima usluga teretane
+        * i svim stranicama koje se otvaraju klikom na "Prikaži više..."
+    * paketima usluga igraonica
+        * i svim stranicama koje se otvaraju klikom na "Prikaži više..."
+
+Uraditi u toku ovog zadatka (podsetnik):
+* Forma za plaćanje
+* Forma za kupovinu paketa usluga igraonice
+* U pdf dodati formu za kupovinu paketa usluga teretane
+* U pdf dodati formu za kupovinu paketa usluga igraonice
+* U pdf dodati formu za plaćanje
+
 Planirano za naredni zadatak:
-* 
+* Finalne izmene i unapređenja postojeće verzije projekta.
+* Projekat je poslat profesoru i asistentu.
 
 **Tamara Ivanović 1108/2020**
 

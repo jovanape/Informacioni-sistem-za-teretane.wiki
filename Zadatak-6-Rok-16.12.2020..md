@@ -46,4 +46,5 @@ Urađeno za ovaj zadatak:
 * Napravljena osnovna kontrukcija i osnovni pozivi u trening-api
 
 Planirano za naredni zadatak:
+* Učestvovati u pravljenju demo-a za bar jedan slučaj upotrebe.
 * Dodavanje novih endpoint-a u na api, kao i simulacija citanja iz JSON file-a umesto baze

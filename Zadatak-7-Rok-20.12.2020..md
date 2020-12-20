@@ -48,6 +48,10 @@ Planirano za naredni zadatak:
 **Katarina Đurić 1069/2020**
 
 Urađeno za ovaj zadatak:
-*
+* Napravljen funcionalni api koji ce simulirati konekciju sa bazom citanjem iz JSON fajlova.
+* Pokriven slucaj citanja svih lokacija, sala po lokaciji, svih grupnih treninga po treneru sa dodatnim informacijama
+* Planirano zakazivanje i azuriranje grupnih treninga
+
 Planirano za naredni zadatak:
-*
+* Finalne izmene i unapređenja postojeće verzije projekta.
+* Projekat je poslat profesoru i asistentu.

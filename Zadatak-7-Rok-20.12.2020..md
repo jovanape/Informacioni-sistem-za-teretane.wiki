@@ -51,6 +51,7 @@ Urađeno za ovaj zadatak:
 * Napravljen funcionalni api koji ce simulirati konekciju sa bazom citanjem iz JSON fajlova.
 * Dodavanje entiteta koji predstavljaju tabele u bazi. Kao i modele koji ce odgovarati response-u api-ja
 * Pokriven slucaj citanja svih lokacija, sala po lokaciji, svih grupnih treninga po treneru sa dodatnim informacijama
+* Citanje svih zaposlenih iz baze
 * Planirano zakazivanje i azuriranje grupnih treninga
 
 Planirano za naredni zadatak:

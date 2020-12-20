@@ -40,4 +40,9 @@ Urađeno za ovaj zadatak:Planirano za naredni zadatak:
 
 **Katarina Đurić 1069/2020**
 
-Urađeno za ovaj zadatak:Planirano za naredni zadatak:
+Urađeno za ovaj zadatak:
+* Manjih izmene nad komponentama za grupni trening. 
+* Napravljen direktorijum sa svim zavisnostima za razvijanje backend strane projekta
+* Napravljena osnovna kontrukcija i osnovni pozivi u trening-api
+Planirano za naredni zadatak:
+* Dodavanje novih endpoint-a u na api, kao i simulacija citanja iz JSON file-a umesto baze

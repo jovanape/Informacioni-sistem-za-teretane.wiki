@@ -30,7 +30,10 @@ Planirano za naredni zadatak:
 **Jana Jovičić 1097/2019**
 
 Urađeno za ovaj zadatak:
-* 
+* U komponentu raspored je dodato zakazivanje i otkazivanje termina personalnog treninga iz perspektive personalnog trenera
+* U pdf je dodat opis dela korisničkog interfejsa koji se odnosi na licence
+* Usklađivanje slucajeva upotrebe vezanih za licencu, odgovarajućih tabela u ER dijagramu i odgovarajućeg dela korisničkog interfejsa
+
 Planirano za naredni zadatak:
 * 
 

@@ -11,12 +11,10 @@ Urađeno za ovaj zadatak:
 * Napravljena je forma za plaćanje.
 * Forma za kupovinu paketa usluga igraonice.
 * Dodata nova stranica sa trenerima.
-* Finalne izmene
-
-Uraditi u toku ovog zadatka (podsetnik):
 * U pdf dodati formu za kupovinu paketa usluga teretane
 * U pdf dodati formu za kupovinu paketa usluga igraonice
 * U pdf dodati formu za plaćanje
+* Finalne izmene
 
 Planirano za naredni zadatak:
 * Finalne izmene i unapređenja postojeće verzije projekta.

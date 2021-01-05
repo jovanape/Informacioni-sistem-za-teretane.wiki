@@ -9,9 +9,11 @@ Urađeno za ovaj zadatak:
     * paketima usluga igraonica
         * i svim stranicama koje se otvaraju klikom na "Prikaži više..."
 * Napravljena je forma za plaćanje.
+* Forma za kupovinu paketa usluga igraonice.
+* Dodata nova stranica sa trenerima.
+* Finalne izmene
 
 Uraditi u toku ovog zadatka (podsetnik):
-* Forma za kupovinu paketa usluga igraonice
 * U pdf dodati formu za kupovinu paketa usluga teretane
 * U pdf dodati formu za kupovinu paketa usluga igraonice
 * U pdf dodati formu za plaćanje

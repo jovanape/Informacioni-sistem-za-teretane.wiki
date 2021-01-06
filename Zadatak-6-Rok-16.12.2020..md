@@ -35,7 +35,14 @@ Planirano za naredni zadatak:
 
 **Selena Vukadinović 1070/2020**
 
-Urađeno za ovaj zadatak:Planirano za naredni zadatak:
+Urađeno za ovaj zadatak:
+* Inicijalizacija korisničkog interfejsa: toolbar, footer, promo deo, početna i info strana, login i strana za registraciju
+* Ostale komponente na kojima sam više radila: Raspored treninga trenera, klijenta i recepcionara, administracija, evidencija dolaska u igraonicu
+* Pravljenje komponenti i razvrstavanje u sekcije, autentikacija i autorizacija sa klijentske strane
+* Rutiranje, dugme koje vodi ka vrhu strane
+
+Planirano za naredni zadatak:
+* Učestvovati u pravljenju demoa sa klijentske strane: slanje zahteva, servisi, prikaz rezultata.
 
 
 **Katarina Đurić 1069/2020**

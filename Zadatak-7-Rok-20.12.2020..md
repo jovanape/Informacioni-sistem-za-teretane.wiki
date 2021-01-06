@@ -41,9 +41,14 @@ Planirano za naredni zadatak:
 **Selena Vukadinović 1070/2020**
 
 Urađeno za ovaj zadatak:
-*
+* Rad na servisima sa Tamarom
+* Pravljenje modela podataka: Korisnici, Lokacija, Sala, Zakazani trening, UlogovaniKorisnik i pomoćne klase
+* Forme na strani i funkcije za obradu i prikaz zahteva: dodavanje novog treninga, azuriranje termina, broja korisnika i sale, otkazivanje termina, prikaz korisnika prijavljenih na treninge trenera
+
 Planirano za naredni zadatak:
-*
+* Završiti login stranu
+* Ispraviti greške na korisničkoj strani
+* Snimiti video koji prikazuje rad aplikacije
 
 **Katarina Đurić 1069/2020**
 

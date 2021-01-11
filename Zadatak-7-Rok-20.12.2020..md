@@ -23,9 +23,9 @@ Planirano za naredni zadatak:
 **Tamara Ivanović 1108/2020**
 
 Urađeno za ovaj zadatak:
-* 
-Planirano za naredni zadatak:
-* 
+* Rad na servisima sa Selenom
+* Ispravljanje grešaka u slučajevima upotrebe, finalne izmene pdf-a
+
 
 **Jana Jovičić 1097/2019**
 
